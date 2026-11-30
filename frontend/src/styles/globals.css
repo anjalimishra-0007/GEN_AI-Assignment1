@@ -1,0 +1,96 @@
+@import "katex/dist/katex.min.css";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #0b1020;
+  --surface: #11182c;
+  --elevated: #172038;
+  --border: #23304f;
+  --text: #f1f5f9;
+  --muted: #94a3b8;
+  --sky: #38bdf8;
+  --amber: #f59e0b;
+  --emerald: #34d399;
+  --rose: #fb7185;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+  background: var(--bg);
+  color: var(--text);
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #2b395c;
+  border-radius: 9999px;
+}
+
+.glass-card {
+  background: rgba(17, 24, 44, 0.78);
+  border: 1px solid rgba(56, 189, 248, 0.14);
+  backdrop-filter: blur(12px);
+}
+
+.prose-lumina p {
+  margin-bottom: 0.65rem;
+  line-height: 1.65;
+}
+.prose-lumina p:last-child {
+  margin-bottom: 0;
+}
+.prose-lumina ul,
+.prose-lumina ol {
+  margin: 0.5rem 0 0.75rem 1.25rem;
+}
+.prose-lumina ul {
+  list-style: disc;
+}
+.prose-lumina ol {
+  list-style: decimal;
+}
+.prose-lumina li {
+  margin-bottom: 0.3rem;
+}
+.prose-lumina code {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.84em;
+  background: rgba(56, 189, 248, 0.12);
+  color: #7dd3fc;
+  padding: 0.12rem 0.35rem;
+  border-radius: 0.3rem;
+}
+.prose-lumina pre {
+  background: #070b16;
+  border: 1px solid #23304f;
+  padding: 0.85rem;
+  border-radius: 0.65rem;
+  overflow-x: auto;
+  margin: 0.65rem 0;
+}
+.prose-lumina pre code {
+  background: transparent;
+  padding: 0;
+  color: #e2e8f0;
+}
+.prose-lumina blockquote {
+  border-left: 2px solid #f59e0b;
+  padding-left: 0.75rem;
+  color: #cbd5e1;
+  font-size: 0.9em;
+  margin: 0.6rem 0;
+}
