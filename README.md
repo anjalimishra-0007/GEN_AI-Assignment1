@@ -65,3 +65,7 @@ cd backend && .venv/bin/pytest -v
 # Frontend TypeScript check, ESLint, and production build
 cd frontend && npm run typecheck && npm run lint && npm run build
 ```
+
+---
+
+**Off Campus Code:** `7D69UE`
